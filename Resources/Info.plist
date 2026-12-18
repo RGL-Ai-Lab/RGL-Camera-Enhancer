@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>RGLCameraEnhancer</string>
+<key>CFBundleIdentifier</key><string>lab.rgl.opensource.camera-enhancer</string>
+<key>CFBundleName</key><string>RGL Camera Enhancer</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>NSCameraUsageDescription</key><string>RGL Camera Enhancer uses the built-in camera for local preview after you click Start. It does not record or transmit frames.</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
